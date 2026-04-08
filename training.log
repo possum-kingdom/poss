@@ -1,0 +1,19 @@
+Device: mps, World size: 1
+/Users/stevendeleon/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+You are using the default legacy behaviour of the <class 'transformers.models.t5.tokenization_t5.T5Tokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+Gradient checkpointing enabled
+Model: tiny — 211,565,155 total, 38,770,659 trainable
+
+============================================================
+PHASE 1/6: 64x64, 8 frames, 20 epochs, lr=0.0003
+============================================================
+  [0][10/1722] loss=1.2863 dit=1.2828 vae_r=0.4074
+  [0][20/1722] loss=1.1696 dit=1.1662 vae_r=0.1556
+  [0][30/1722] loss=1.1302 dit=1.1269 vae_r=0.2611
+  [0][40/1722] loss=1.1017 dit=1.0984 vae_r=0.2136
+  [0][50/1722] loss=1.0942 dit=1.0910 vae_r=0.2273
+  [0][60/1722] loss=1.0845 dit=1.0811 vae_r=0.3395
+  [0][70/1722] loss=1.0746 dit=1.0712 vae_r=0.2434
+  [0][80/1722] loss=1.0654 dit=1.0621 vae_r=0.2535
+  [0][90/1722] loss=1.0595 dit=1.0562 vae_r=0.2580
